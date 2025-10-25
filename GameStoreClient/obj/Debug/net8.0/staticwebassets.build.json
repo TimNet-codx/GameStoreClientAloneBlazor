@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "zGmATzgYTbTx/H0E7OxQTF9bCmvJr77NfGD8Xn7v90U=",
+  "Source": "GameStoreClient",
+  "BasePath": "_content/GameStoreClient",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "GameStoreClient\\wwwroot",
+      "Source": "GameStoreClient",
+      "ContentRoot": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\wwwroot\\",
+      "BasePath": "_content/GameStoreClient",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\obj\\Debug\\net8.0\\scopedcss\\bundle\\GameStoreClient.styles.css",
+      "SourceId": "GameStoreClient",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/GameStoreClient",
+      "RelativePath": "GameStoreClient.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\obj\\Debug\\net8.0\\scopedcss\\bundle\\GameStoreClient.styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\GameStoreClient.bundle.scp.css",
+      "SourceId": "GameStoreClient",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/GameStoreClient",
+      "RelativePath": "GameStoreClient.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\GameStoreClient.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\wwwroot\\app.css",
+      "SourceId": "GameStoreClient",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\wwwroot\\",
+      "BasePath": "_content/GameStoreClient",
+      "RelativePath": "app.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.css"
+    }
+  ]
+}

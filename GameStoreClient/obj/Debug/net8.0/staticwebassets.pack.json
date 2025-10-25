@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\GameStoreClient.bundle.scp.css",
+      "PackagePath": "staticwebassets\\GameStoreClient.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\HP\\source\\repos\\GameStoreClient\\GameStoreClient\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GameStoreClient.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.GameStoreClient.props",
+      "PackagePath": "build\\GameStoreClient.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.GameStoreClient.props",
+      "PackagePath": "buildMultiTargeting\\GameStoreClient.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.GameStoreClient.props",
+      "PackagePath": "buildTransitive\\GameStoreClient.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
